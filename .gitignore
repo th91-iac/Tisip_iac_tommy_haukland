@@ -11,3 +11,4 @@ override.tf.json
 
 # Modul 6 – bootstrap-stackens verdier
 **/backend/terraform.tfvars
+modules/**/.terraform.lock.hcl
